@@ -1,0 +1,31 @@
+{
+  "final_name": "Mazz Tessera Gen Light 9B",
+  "release_tag": "standard",
+  "exported_at": "2026-12-22T23:20:51+0000",
+  "total_seconds": 176.9,
+  "identity": {
+    "organization": "Mazz Tessera",
+    "name": "Mazz Tessera Gen Light 9B",
+    "basename": "Mazz Tessera Gen Light 9B",
+    "description": "Mazz Tessera Gen Light 9B — modèle de langage MAZZ TESSERA (standard), fine-tuné QLoRA (Hermes, code, maths, biomédical, sciences).",
+    "license": "apache-2.0"
+  },
+  "quants": [
+    "Q4_K_M"
+  ],
+  "files": [
+    {
+      "filename": "Mazz_Tessera_Gen_Light_9B_Q4_K_M.gguf",
+      "quant": "Q4_K_M",
+      "release_tag": "standard",
+      "final_name": "Mazz Tessera Gen Light 9B",
+      "bytes": 5681018272,
+      "gb": 5.29,
+      "sha256": "f5b28918f8ea7b8e01a1aa15cb169cf95e9a5667e3b5b7e34e6501e5ab5218e6",
+      "smoke_test_returncode": 0,
+      "smoke_test_seconds": 12.3,
+      "smoke_test_sample": "Modules fit well,\nReused across the system,\nClean and organized.\n\n**Modular code** is",
+      "smoke_test_ok": true
+    }
+  ]
+}

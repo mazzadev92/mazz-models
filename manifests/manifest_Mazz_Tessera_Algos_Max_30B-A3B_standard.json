@@ -1,0 +1,31 @@
+{
+  "final_name": "Mazz Tessera Algos Max 30B-A3B",
+  "release_tag": "standard",
+  "exported_at": "2026-12-22T22:46:11+0000",
+  "total_seconds": 602.0,
+  "identity": {
+    "organization": "Mazz Tessera",
+    "name": "Mazz Tessera Algos Max 30B-A3B",
+    "basename": "Mazz Tessera Algos Max 30B-A3B",
+    "description": "Mazz Tessera Algos Max 30B-A3B — modèle de langage MAZZ TESSERA (standard), fine-tuné QLoRA (Hermes, code, maths, biomédical, sciences).",
+    "license": "apache-2.0"
+  },
+  "quants": [
+    "Q4_K_M"
+  ],
+  "files": [
+    {
+      "filename": "Mazz_Tessera_Algos_Max_30B-A3B_Q4_K_M.gguf",
+      "quant": "Q4_K_M",
+      "release_tag": "standard",
+      "final_name": "Mazz Tessera Algos Max 30B-A3B",
+      "bytes": 18556694560,
+      "gb": 17.28,
+      "sha256": "be8ae5cdc3efefabbeac8176523b84031f9d0cfcb34fea5177907b6624f2a4bf",
+      "smoke_test_returncode": 0,
+      "smoke_test_seconds": 29.9,
+      "smoke_test_sample": "Here's a haiku about modular code:\n\n**Clean functions stand,  \nEach piece fits, no tangled mess—",
+      "smoke_test_ok": true
+    }
+  ]
+}

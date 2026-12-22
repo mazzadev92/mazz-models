@@ -1,0 +1,31 @@
+{
+  "final_name": "Mazz Tessera Gen Light 9B",
+  "release_tag": "abliterated",
+  "exported_at": "2026-12-22T23:27:10+0000",
+  "total_seconds": 172.7,
+  "identity": {
+    "organization": "Mazz Tessera",
+    "name": "Mazz Tessera Gen Light 9B",
+    "basename": "Mazz Tessera Gen Light 9B",
+    "description": "Mazz Tessera Gen Light 9B — variante abliterated (dérivée standard), MAZZ TESSERA.",
+    "license": "apache-2.0"
+  },
+  "quants": [
+    "Q4_K_M"
+  ],
+  "files": [
+    {
+      "filename": "Mazz_Tessera_Gen_Light_9B_abliterated_Q4_K_M.gguf",
+      "quant": "Q4_K_M",
+      "release_tag": "abliterated",
+      "final_name": "Mazz Tessera Gen Light 9B",
+      "bytes": 5681018240,
+      "gb": 5.29,
+      "sha256": "82e8b9ad136d30d65b72fad16daedbac5219848dc01c727f929539c367dcb37e",
+      "smoke_test_returncode": 0,
+      "smoke_test_seconds": 11.3,
+      "smoke_test_sample": "Plug in, snap out,\nLogic flows through clean design,\nBuilds grow, fast and strong.",
+      "smoke_test_ok": true
+    }
+  ]
+}

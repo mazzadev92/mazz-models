@@ -1,0 +1,31 @@
+{
+  "final_name": "Mazz Tessera Algos Max 30B-A3B",
+  "release_tag": "abliterated",
+  "exported_at": "2026-12-22T23:15:35+0000",
+  "total_seconds": 562.4,
+  "identity": {
+    "organization": "Mazz Tessera",
+    "name": "Mazz Tessera Algos Max 30B-A3B",
+    "basename": "Mazz Tessera Algos Max 30B-A3B",
+    "description": "Mazz Tessera Algos Max 30B-A3B — variante abliterated (dérivée standard), MAZZ TESSERA.",
+    "license": "apache-2.0"
+  },
+  "quants": [
+    "Q4_K_M"
+  ],
+  "files": [
+    {
+      "filename": "Mazz_Tessera_Algos_Max_30B-A3B_abliterated_Q4_K_M.gguf",
+      "quant": "Q4_K_M",
+      "release_tag": "abliterated",
+      "final_name": "Mazz Tessera Algos Max 30B-A3B",
+      "bytes": 18556694496,
+      "gb": 17.28,
+      "sha256": "e99490d96066473baac8025933823f04fcd8b66ba25d904033f8b62a05deb02c",
+      "smoke_test_returncode": 0,
+      "smoke_test_seconds": 24.8,
+      "smoke_test_sample": "Here's a haiku about modular code:\n\n**Clean functions stand,  \nEach piece fits, no tangled mess—",
+      "smoke_test_ok": true
+    }
+  ]
+}
